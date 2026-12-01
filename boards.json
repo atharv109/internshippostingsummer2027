@@ -1,5 +1,6 @@
 {
  "10x": null,
+ "10x Dental": null,
  "10x Science": null,
  "1stCollab": null,
  "222": null,
@@ -51,6 +52,7 @@
  },
  "Acely": null,
  "Activeloop": null,
+ "Adalat AI": null,
  "Adam": null,
  "Adaptional": null,
  "Adaptyv": {
@@ -89,8 +91,10 @@
   "team_size": 10
  },
  "AgentPhone": null,
+ "Agentcard": null,
  "AgileMD": null,
  "Aglide": null,
+ "Agnost AI": null,
  "AiPrise": {
   "ats": "ashby",
   "batch": "Summer 2022",
@@ -211,6 +215,7 @@
  "ArchForm": null,
  "ArchiLabs": null,
  "Archon": null,
+ "Arden": null,
  "Ardent": null,
  "Aren": null,
  "Arini": {
@@ -226,6 +231,7 @@
   "team_size": 55
  },
  "Arlo Industries": null,
+ "Armature": null,
  "Arpari": null,
  "Array Labs": null,
  "Artie": {
@@ -345,6 +351,8 @@
   "team_size": null
  },
  "Autonomous Technologies Group": null,
+ "Autoresearch, Inc.": null,
+ "Autosana": null,
  "Autostep": null,
  "Autumn": null,
  "Avallon AI": null,
@@ -382,6 +390,7 @@
  "BIK": null,
  "Balance": null,
  "Baraka": null,
+ "Bayworks": null,
  "BeGo": null,
  "Beacons": null,
  "Beam": {
@@ -465,6 +474,12 @@
  },
  "Bloom Institute of Technology": null,
  "Bloomy": null,
+ "Blue": {
+  "ats": "lever",
+  "batch": "Summer 2025",
+  "slug": "blue",
+  "team_size": 7
+ },
  "Blue Onion": null,
  "BlueCargo": null,
  "BlueHill Payments": null,
@@ -497,6 +512,7 @@
   "team_size": 4
  },
  "Branch8": null,
+ "Bravi": null,
  "Bree": {
   "ats": "ashby",
   "batch": "Summer 2021",
@@ -846,6 +862,7 @@
  },
  "Consus": null,
  "Conta Simples": null,
+ "Context.dev": null,
  "Contrario": null,
  "Conveo": {
   "ats": "ashby",
@@ -863,6 +880,7 @@
  },
  "Copperlane": null,
  "CopyCat AI": null,
+ "Corelayer": null,
  "Corgea": null,
  "Corgi": null,
  "Corgi Insurance": null,
@@ -877,6 +895,7 @@
  "Cotera": null,
  "Cotool": null,
  "Coulomb AI": null,
+ "Cova": null,
  "Coval": null,
  "Covera": null,
  "Coverage Cat": null,
@@ -886,6 +905,12 @@
  "CreativeMode": null,
  "Credal.ai": null,
  "Crew": null,
+ "CrowdVolt": {
+  "ats": "ashby",
+  "batch": "Winter 2024",
+  "slug": "crowdvolt",
+  "team_size": 12
+ },
  "Crustdata": null,
  "Cua": null,
  "Culdesac": {
@@ -913,6 +938,7 @@
   "slug": "darwin",
   "team_size": 4
  },
+ "Darwin Robotics": null,
  "Data Driven Bioscience": null,
  "Datafold": {
   "ats": "ashby",
@@ -972,6 +998,7 @@
  "Dexter": null,
  "Diffuse Bio": null,
  "DigiBuild": null,
+ "DigiBuild Resilience": null,
  "Digipals": null,
  "DiligenceSquared": {
   "ats": "ashby",
@@ -1030,7 +1057,9 @@
  "DreamCraft Entertainment, Inc.": null,
  "Drillbit": null,
  "Drip Capital": null,
+ "Dripos": null,
  "DryMerge": null,
+ "Dualizer": null,
  "Duckie": null,
  "Duffel": {
   "ats": "ashby",
@@ -1068,6 +1097,7 @@
   "team_size": 18
  },
  "Elevate": null,
+ "Elip AI": null,
  "Ellipsis": null,
  "Ello": {
   "ats": "ashby",
@@ -1102,6 +1132,7 @@
  },
  "Entangl": null,
  "Epinoma": null,
+ "Epsilab": null,
  "Epsilon3": {
   "ats": "lever",
   "batch": "Summer 2021",
@@ -1268,6 +1299,8 @@
   "slug": "flutterflow",
   "team_size": 55
  },
+ "FluxCap": null,
+ "Fondo": null,
  "Forage": null,
  "Forge": null,
  "Forge Automation": null,
@@ -1285,6 +1318,12 @@
   "team_size": 29
  },
  "Foundation Industries": null,
+ "Fours": {
+  "ats": "ashby",
+  "batch": "Winter 2023",
+  "slug": "fours",
+  "team_size": 76
+ },
  "Fractional": null,
  "Freebuff": null,
  "Fresco": null,
@@ -1295,6 +1334,7 @@
   "team_size": 120
  },
  "Freya": null,
+ "FrontPage": null,
  "Function of Beauty": null,
  "FurtherAI": {
   "ats": "ashby",
@@ -1311,6 +1351,7 @@
   "slug": "goatgroup",
   "team_size": 1600
  },
+ "GRU Space": null,
  "GUILD": {
   "ats": "ashby",
   "batch": "Summer 2026",
@@ -1326,6 +1367,7 @@
   "team_size": 35
  },
  "Gather": null,
+ "GatherHQ": null,
  "Gauge": null,
  "Gauss": null,
  "Gecko Robotics": {
@@ -1471,6 +1513,12 @@
  },
  "HappyRobot": null,
  "Harbera": null,
+ "Harbor": {
+  "ats": "ashby",
+  "batch": "Spring 2026",
+  "slug": "harbor",
+  "team_size": 4
+ },
  "Harper": null,
  "Haven": {
   "ats": "greenhouse",
@@ -1533,6 +1581,7 @@
   "slug": "homebase",
   "team_size": 20
  },
+ "Hop Aero": null,
  "Hotplate": {
   "ats": "ashby",
   "batch": "Summer 2020",
@@ -1541,6 +1590,7 @@
  },
  "Housewarming": null,
  "Hub": null,
+ "Hub Labs": null,
  "Hubble": null,
  "Humaans": {
   "ats": "ashby",
@@ -1578,6 +1628,7 @@
   "slug": "hypercubic",
   "team_size": 3
  },
+ "Hyperdesk": null,
  "Hyperspell": {
   "ats": "ashby",
   "batch": "Fall 2025",
@@ -1604,6 +1655,8 @@
  "Indemni": null,
  "Inden": null,
  "Infer": null,
+ "InferEdge": null,
+ "Infera": null,
  "Infinia": null,
  "Infinite": {
   "ats": "ashby",
@@ -1846,6 +1899,7 @@
  "Ledger Investing": null,
  "Leena AI": null,
  "Leeroo": null,
+ "LegalOS": null,
  "Legalist": {
   "ats": "greenhouse",
   "batch": "Summer 2016",
@@ -1890,6 +1944,12 @@
   "batch": "Winter 2023",
   "slug": "litellm",
   "team_size": 20
+ },
+ "Litmus": {
+  "ats": "ashby",
+  "batch": "Summer 2026",
+  "slug": "litmus",
+  "team_size": 4
  },
  "LiveFlow": {
   "ats": "ashby",
@@ -1971,6 +2031,7 @@
   "slug": "marble",
   "team_size": 2
  },
+ "Marengo": null,
  "Margin": null,
  "Maritime Fusion": null,
  "Mashgin": {
@@ -2057,6 +2118,7 @@
   "team_size": 130
  },
  "Middleware": null,
+ "Million": null,
  "MindFi": null,
  "MindFort": null,
  "Mineflow": null,
@@ -2182,6 +2244,8 @@
   "slug": "netomi",
   "team_size": 3
  },
+ "Netter": null,
+ "NetworkOcean": null,
  "Neuromorphic": null,
  "New Story": null,
  "NewsCatcher": null,
@@ -2241,6 +2305,7 @@
   "team_size": 35
  },
  "Nozomio": null,
+ "Nucleo": null,
  "Numen": null,
  "Numeral": {
   "ats": "ashby",
@@ -2314,6 +2379,7 @@
  "Ooak Data": null,
  "Opalite Health": null,
  "Open": null,
+ "OpenSpec": null,
  "OpenUnit": null,
  "OpenWork": {
   "ats": "greenhouse",
@@ -2475,6 +2541,12 @@
  "Pesto": null,
  "Petrarch": null,
  "PgDog": null,
+ "Pharos": {
+  "ats": "ashby",
+  "batch": "Summer 2024",
+  "slug": "pharos",
+  "team_size": 10
+ },
  "Phoenix": {
   "ats": "ashby",
   "batch": "Winter 2021",
@@ -2577,6 +2649,12 @@
   "batch": "Summer 2017",
   "slug": "prelim",
   "team_size": 49
+ },
+ "Preload": {
+  "ats": "greenhouse",
+  "batch": "Fall 2026",
+  "slug": "preload",
+  "team_size": 3
  },
  "Prembly (formerly Identitypass)": null,
  "Prequel": null,
@@ -2753,6 +2831,7 @@
  "Reason Machines": null,
  "Rebill": null,
  "Rebolt": null,
+ "Rebulk": null,
  "Recall.ai": null,
  "Recidiviz": {
   "ats": "greenhouse",
@@ -2800,6 +2879,12 @@
   "team_size": null
  },
  "Remi": null,
+ "Render": {
+  "ats": "ashby",
+  "batch": "Winter 2027",
+  "slug": "render",
+  "team_size": 3
+ },
  "RentHop": null,
  "Replicas": null,
  "Replit": {
@@ -2955,6 +3040,7 @@
  },
  "Salus": null,
  "Sameday": null,
+ "Samora AI": null,
  "Sant\u00e9": null,
  "Saphira AI": null,
  "Sapling.ai": null,
@@ -2974,6 +3060,7 @@
  "Seal": null,
  "Seam": null,
  "Seeing Systems": null,
+ "Selfin": null,
  "Semble": null,
  "Sendbird": {
   "ats": "greenhouse",
@@ -3005,6 +3092,7 @@
   "slug": "shepherd",
   "team_size": 60
  },
+ "Sherpa": null,
  "Shiboleth": null,
  "Shimmer": null,
  "ShipBob": null,
@@ -3145,6 +3233,7 @@
   "slug": "speak",
   "team_size": 40
  },
+ "Specific Labs": null,
  "Speedy Labs": null,
  "Speko": null,
  "Spellbrush": {
@@ -3230,6 +3319,7 @@
  "Strong Compute": null,
  "Structured AI": null,
  "SubImage": null,
+ "Subimage": null,
  "Subsets": {
   "ats": "ashby",
   "batch": "Summer 2023",
@@ -3254,6 +3344,7 @@
   "slug": "superset",
   "team_size": 4
  },
+ "SureBright": null,
  "Surface Labs": null,
  "Svix": {
   "ats": "ashby",
@@ -3311,6 +3402,7 @@
   "slug": "taktile",
   "team_size": 150
  },
+ "Talkable": null,
  "Tamarind Bio": {
   "ats": "ashby",
   "batch": "Winter 2024",
@@ -3347,6 +3439,7 @@
   "slug": "tempo",
   "team_size": 8
  },
+ "Tenet Industries": null,
  "Tennr": {
   "ats": "ashby",
   "batch": "Winter 2023",
@@ -3428,12 +3521,20 @@
  "Tracecat": null,
  "Tractian": null,
  "TrainLoop": null,
+ "Trainy": null,
  "TransAstra Corporation": null,
  "Trata": null,
  "Trayd": null,
+ "Treasury Prime": {
+  "ats": "greenhouse",
+  "batch": "Winter 2018",
+  "slug": "treasuryprime",
+  "team_size": 100
+ },
  "Treblo": null,
  "Trelium": null,
  "Trellis AI": null,
+ "Trexo Robotics": null,
  "Triomics": {
   "ats": "ashby",
   "batch": "Winter 2021",
@@ -3442,6 +3543,7 @@
  },
  "TrueBiz": null,
  "TrueClaim": null,
+ "Trueplace": null,
  "Truewind": null,
  "Truss": null,
  "TryNearby": null,
@@ -3466,6 +3568,7 @@
   "slug": "turion-space",
   "team_size": 15
  },
+ "Turnstone": null,
  "Twenty": {
   "ats": "ashby",
   "batch": "Summer 2023",
@@ -3490,6 +3593,7 @@
  },
  "Unbound": null,
  "Uno Wallet": null,
+ "Unravel Carbon": null,
  "Unsiloed AI": null,
  "Unsloth AI": null,
  "Untether Labs": null,
@@ -3559,6 +3663,8 @@
   "slug": "verahealth",
   "team_size": 6
  },
+ "Verdant": null,
+ "Verdun": null,
  "Verge Genomics": {
   "ats": "ashby",
   "batch": "Summer 2015",
@@ -3612,6 +3718,7 @@
  },
  "VoiceOS": null,
  "Voiceops": null,
+ "Voicepanel": null,
  "Volantio": null,
  "Volaren": null,
  "Volaren Inc.": null,
@@ -3701,6 +3808,7 @@
  "Yassir": null,
  "Yondu": null,
  "YouShift": null,
+ "Yuma AI": null,
  "Yummy Future": null,
  "Zalos": null,
  "Zapier": {
@@ -3783,9 +3891,12 @@
   "slug": "doola",
   "team_size": 43
  },
+ "e2e": null,
  "ego": null,
+ "elbic (formerly KugelAudio)": null,
  "flowscope": null,
  "goodfin": null,
+ "horizontal.": null,
  "iSono Health": null,
  "idler": {
   "ats": "ashby",
@@ -3823,6 +3934,7 @@
  },
  "testRigor": null,
  "throxy": null,
+ "traceroot": null,
  "truemetrics": null,
  "truthsystems": null,
  "voize": {
