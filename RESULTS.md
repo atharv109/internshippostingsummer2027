@@ -1,60 +1,60 @@
 # Startup software internships not on SimplifyJobs
 
-Updated 2026-12-30 23:14 UTC. 54 open to F-1 students, 7 excluded for citizenship/ITAR/sponsorship wording (see results.csv). Sorted fewest likely applicants first.
+Updated 2026-12-31 18:51 UTC. 54 open to F-1 students, 7 excluded for citizenship/ITAR/sponsorship wording (see results.csv). Sorted fewest likely applicants first.
 
 | Company | Role | Location | Age | Team | Pay | Link |
 |---|---|---|---|---|---|---|
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) | 7d | 16 | None | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8) |
-| Rescale | Intern - Software Engineer, Agent Platform | Remote (United States) | 19d | 250 | $48.35 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) |
+| Rescale | Intern - Software Engineer, Agent Platform | Remote (United States) | 20d | 250 | $48.35 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) |
 | Hypercubic | Founding Software Engineer (Backend) - Intern | San Francisco | 21d | 3 | None | [Apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f) |
 | Litmus | Industrial Engineering Intern - Summer 2027 | Santa Clara, California | 26d | 4 | $28 per hour | [Apply](https://jobs.ashbyhq.com/litmus/429f682a-10b4-456a-8d66-8c5c13c6425e) |
-| Blacksmith | Software Engineering Intern | New York City | 30d | 3 | $80 per hour | [Apply](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) |
-| Eight Sleep | New Grad - Engineering (internship) | New York City | 35d | 100 | None | [Apply](https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a) |
-| Fours | QA Engineering Intern | Vancouver, BC | 36d | 76 | None | [Apply](https://jobs.ashbyhq.com/fours/355c0538-6c93-4520-ad86-c8101ad56f4d) |
-| AON3D | Software Developer Intern | Montréal, Quebec, Canada | 40d | 40 |  | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
-| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 61d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
-| Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 61d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
-| Stripe | PhD Machine Learning Engineer, Intern | Toronto | 61d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
-| Stripe | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 61d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
-| Bitmovin | Software Engineer Intern - Summer 2027 (AI & Beyond Incubator) | Vienna; Klagenfurt; Berlin | 65d | 145 |  | [Apply](https://bitmovin.com/careers/8916523002?gh_jid=8916523002) |
-| Julius | Investment Banking - AI Research (MBA Intern) | Remote | 70d | 10 | $2K – $12K per week • Offers Bonus | [Apply](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) |
-| Orbital Operations | Summer 2027 Internship - Engineering | Long Beach, CA | 71d | 10 |  | [Apply](https://job-boards.greenhouse.io/orbitaloperations/jobs/4375099009) |
-| Scale AI | Machine Learning Research Intern (Summer 2027) | New York, NY; San Francisco, CA | 72d | 500 |  | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
-| Taktile | Software Engineer Internship for HPI Students | Berlin Office  | 77d | 150 | None | [Apply](https://jobs.ashbyhq.com/taktile/e8f17427-9dbf-49ae-9401-bcd0f3e13f4a) |
-| Taktile | Software Engineer Intern | Iasi Office | 84d | 150 | None | [Apply](https://jobs.ashbyhq.com/taktile/bce11078-1da2-4826-a70e-7eccfd702dd1) |
+| Blacksmith | Software Engineering Intern | New York City | 31d | 3 | $80 per hour | [Apply](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) |
+| Eight Sleep | New Grad - Engineering (internship) | New York City | 36d | 100 | None | [Apply](https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a) |
+| Fours | QA Engineering Intern | Vancouver, BC | 37d | 76 | None | [Apply](https://jobs.ashbyhq.com/fours/355c0538-6c93-4520-ad86-c8101ad56f4d) |
+| AON3D | Software Developer Intern | Montréal, Quebec, Canada | 41d | 40 |  | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
+| Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 62d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
+| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 62d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
+| Stripe | PhD Machine Learning Engineer, Intern | Toronto | 62d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
+| Stripe | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 62d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
+| Bitmovin | Software Engineer Intern - Summer 2027 (AI & Beyond Incubator) | Vienna; Klagenfurt; Berlin | 66d | 145 |  | [Apply](https://bitmovin.com/careers/8916523002?gh_jid=8916523002) |
+| Julius | Investment Banking - AI Research (MBA Intern) | Remote | 71d | 10 | $2K – $12K per week • Offers Bonus | [Apply](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) |
+| Orbital Operations | Summer 2027 Internship - Engineering | Long Beach, CA | 72d | 10 |  | [Apply](https://job-boards.greenhouse.io/orbitaloperations/jobs/4375099009) |
+| Scale AI | Machine Learning Research Intern (Summer 2027) | New York, NY; San Francisco, CA | 73d | 500 |  | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
+| Taktile | Software Engineer Internship for HPI Students | Berlin Office  | 78d | 150 | None | [Apply](https://jobs.ashbyhq.com/taktile/e8f17427-9dbf-49ae-9401-bcd0f3e13f4a) |
+| Taktile | Software Engineer Intern | Iasi Office | 85d | 150 | None | [Apply](https://jobs.ashbyhq.com/taktile/bce11078-1da2-4826-a70e-7eccfd702dd1) |
 | Relling | Controls Engineering Intern | San Francisco | 89d |  | None | [Apply](https://jobs.ashbyhq.com/Relling/7bd1608d-00e2-432a-b2ff-99ce92c13cf3) |
 | Relling | Robotics Software Engineering Intern | San Francisco | 89d |  | None | [Apply](https://jobs.ashbyhq.com/Relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e) |
 | Relling | Mechatronics Engineering Intern | San Francisco | 89d |  | None | [Apply](https://jobs.ashbyhq.com/Relling/91369822-84d7-4d24-b2e8-287201f00acd) |
-| Stripe | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | 91d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
-| reflect-orbital | Mission Operations Engineering Intern | Hawthorne, CA | 96d |  | $27 – $31 per hour | [Apply](https://jobs.ashbyhq.com/reflect-orbital/7ec00657-344f-4a53-b1b2-b6623a8b95bc) |
+| Stripe | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | 92d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
 | Stripe | Financial Data Analyst Intern, Technical Operations | Singapore | 97d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8186442) |
+| reflect-orbital | Mission Operations Engineering Intern | Hawthorne, CA | 97d |  | $27 – $31 per hour | [Apply](https://jobs.ashbyhq.com/reflect-orbital/7ec00657-344f-4a53-b1b2-b6623a8b95bc) |
 | reflect-orbital | Ground Software Engineering Intern | Hawthorne, CA | 97d |  | $27 – $31 per hour | [Apply](https://jobs.ashbyhq.com/reflect-orbital/c394615d-26c6-4435-ad84-3ca3269c2952) |
-| Gecko Robotics | AI/Machine Learning Engineering Intern | New York City | 105d | 230 | $50 – $90 | [Apply](https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8) |
-| Gecko Robotics | Full Stack Software Engineering Intern | New York City | 105d | 230 | $40 – $80 per hour | [Apply](https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082) |
-| Gecko Robotics | Test & Reliability Engineering Intern | Pittsburgh | 106d | 230 | None | [Apply](https://jobs.ashbyhq.com/gecko-robotics/07b4bc1b-500f-493c-ab28-383b543a3e85) |
-| Gecko Robotics | Software Engineering Intern | Pittsburgh | 106d | 230 | None | [Apply](https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a) |
-| Scale AI | Software Engineering Intern (Summer 2027)  | Doha, Qatar  | 107d | 500 |  | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) |
-| AfterQuery | AI/ML Research Intern | San Francisco | 109d | 30 | $8K per month | [Apply](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde) |
-| Stripe | Software Engineer, Intern | Singapore | 114d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) |
+| Gecko Robotics | AI/Machine Learning Engineering Intern | New York City | 106d | 230 | $50 – $90 | [Apply](https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8) |
+| Gecko Robotics | Full Stack Software Engineering Intern | New York City | 106d | 230 | $40 – $80 per hour | [Apply](https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082) |
+| Gecko Robotics | Test & Reliability Engineering Intern | Pittsburgh | 107d | 230 | None | [Apply](https://jobs.ashbyhq.com/gecko-robotics/07b4bc1b-500f-493c-ab28-383b543a3e85) |
+| Gecko Robotics | Software Engineering Intern | Pittsburgh | 107d | 230 | None | [Apply](https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a) |
+| Scale AI | Software Engineering Intern (Summer 2027)  | Doha, Qatar  | 108d | 500 |  | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) |
+| AfterQuery | AI/ML Research Intern | San Francisco | 110d | 30 | $8K per month | [Apply](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde) |
+| Stripe | Software Engineer, Intern | Singapore | 115d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) |
 | reflect-orbital | Flight Software Engineering Intern | Hawthorne, CA | 119d |  | $27 – $31 per hour | [Apply](https://jobs.ashbyhq.com/reflect-orbital/d2ad1427-89aa-404d-8678-7b8e6dace5e2) |
-| Stripe | Software Engineer, Intern (Summer) | Toronto | 120d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | Stripe | Software Engineer, Intern | London | 121d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
 | Stripe | Software Engineer, Intern  | Bucharest | 121d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8130807) |
+| Stripe | Software Engineer, Intern (Summer) | Toronto | 121d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | Stripe | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 121d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
-| Stripe | Software Engineer, Intern (Summer or Winter) | Dublin | 135d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8097801) |
-| Dedalus Labs | Platform Engineer Intern / Co-op | San Francisco | 137d | 8 | $25 – $50 per hour | [Apply](https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c) |
-| Conveo | Engineering Internship | Antwerp | 148d | 90 | None | [Apply](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f) |
-| One Robot | Machine Learning Intern | San Francisco | 158d | 2 | $6K – $8K per month | [Apply](https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571) |
-| Bild AI | AI/SWE Intern | San Francisco | 163d | 9 | $3K – $10K per month | [Apply](https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364) |
-| Dedalus Labs | Systems Engineer Intern / Co-op | San Francisco | 181d | 8 | $25 – $50 per hour | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6) |
+| Stripe | Software Engineer, Intern (Summer or Winter) | Dublin | 136d | 7000 |  | [Apply](https://stripe.com/jobs/search?gh_jid=8097801) |
+| Dedalus Labs | Platform Engineer Intern / Co-op | San Francisco | 138d | 8 | $25 – $50 per hour | [Apply](https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c) |
+| Conveo | Engineering Internship | Antwerp | 149d | 90 | None | [Apply](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f) |
+| One Robot | Machine Learning Intern | San Francisco | 159d | 2 | $6K – $8K per month | [Apply](https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571) |
+| Bild AI | AI/SWE Intern | San Francisco | 164d | 9 | $3K – $10K per month | [Apply](https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364) |
+| Dedalus Labs | Systems Engineer Intern / Co-op | San Francisco | 182d | 8 | $25 – $50 per hour | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6) |
 | CTGT | Software Engineering Intern (Summer 2027) | San Francisco | 187d | 10 | $8K – $12K per month • Will Sponsor | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155) |
-| Comena | Software Engineering Intern | Munich | 204d | 8 | None | [Apply](https://jobs.ashbyhq.com/comena/7e547b6e-ddb5-4294-8530-84d3001a3cef) |
-| Revise Robotics | Engineering Intern — Summer/Fall 2026 | New York City | 251d | 3 | $8K – $12K per month | [Apply](https://jobs.ashbyhq.com/reviserobotics/7b0426d4-cf8c-4fdf-98a8-5a0360706633) |
+| Comena | Software Engineering Intern | Munich | 205d | 8 | None | [Apply](https://jobs.ashbyhq.com/comena/7e547b6e-ddb5-4294-8530-84d3001a3cef) |
+| Revise Robotics | Engineering Intern — Summer/Fall 2026 | New York City | 252d | 3 | $8K – $12K per month | [Apply](https://jobs.ashbyhq.com/reviserobotics/7b0426d4-cf8c-4fdf-98a8-5a0360706633) |
 | Auctor | Software Engineering Intern | New York | 261d | 30 | $80 per hour | [Apply](https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607) |
 | Odys Aviation | Systems Engineering and Integration Intern | Long Beach CA | 276d | 11 | None | [Apply](https://jobs.ashbyhq.com/odys-aviation/e8a1cc98-f655-45dc-850a-2460f1da6826) |
-| Multiply Labs | Software Intern | San Francisco | 313d | 36 |  | [Apply](https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b) |
+| Multiply Labs | Software Intern | San Francisco | 314d | 36 |  | [Apply](https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b) |
 | AfterQuery | Software Engineering Intern | San Francisco | 408d | 30 | $10K per month | [Apply](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b) |
-| HUD | GTM Engineer Intern (Summer 2027) | San Francisco | 14d | 24 | None | [Apply](https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70) |
+| HUD | GTM Engineer Intern (Summer 2027) | San Francisco | 15d | 24 | None | [Apply](https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70) |
 | Astro Mechanica | Test Engineering Intern | East Bay Area | 58d | 52 | $40 – $55 per hour | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/06ecc8a2-5153-4257-8e54-eb9326a31982) |
 | Astro Mechanica | GNC Engineering Intern | San Francisco | 58d | 52 | $40 – $55 per hour | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/6ee33f39-7a07-4b46-8caf-5f6f7b62eb40) |
-| Sygaldry Technologies | Internship/Research Engineer | Ann Arbor | 70d |  | None | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/97918981-2ef3-4f17-96e1-1ad379f7dab1) |
+| Sygaldry Technologies | Internship/Research Engineer | Ann Arbor | 71d |  | None | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/97918981-2ef3-4f17-96e1-1ad379f7dab1) |
