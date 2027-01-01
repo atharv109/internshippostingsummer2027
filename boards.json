@@ -122,6 +122,7 @@
   "team_size": 55
  },
  "Alder": null,
+ "Aldro": null,
  "AlemHealth": null,
  "Aleph": {
   "ats": "ashby",
@@ -160,6 +161,7 @@
   "slug": "ambral",
   "team_size": 4
  },
+ "Anakin": null,
  "Anara": null,
  "Andco": null,
  "Andromeda Surgical": {
@@ -205,6 +207,7 @@
   "slug": "apolloio",
   "team_size": 800
  },
+ "Applied Electrodynamics, Inc.": null,
  "Apprentice Health": null,
  "AptDeco": null,
  "Apten": null,
@@ -213,6 +216,7 @@
  "Aragorn AI": null,
  "Aravolta": null,
  "ArchForm": null,
+ "Archean Sciences": null,
  "ArchiLabs": null,
  "Archon": null,
  "Arden": null,
@@ -250,6 +254,7 @@
  "Artos": null,
  "Arva AI": null,
  "Arzana": null,
+ "Asakana": null,
  "Asendia AI": null,
  "Aseon Labs": null,
  "Asha Health": null,
@@ -304,6 +309,7 @@
   "slug": "atlas",
   "team_size": 12
  },
+ "Atlia": null,
  "Atlog": null,
  "AtoB": {
   "ats": "ashby",
@@ -357,6 +363,7 @@
  "Autumn": null,
  "Avallon AI": null,
  "Avent": null,
+ "AveryIQ": null,
  "AviaryAI": null,
  "Aviator": null,
  "Avoca": {
@@ -366,6 +373,7 @@
   "team_size": 85
  },
  "Avora": null,
+ "Axal": null,
  "Axel Travel": null,
  "Axiom": {
   "ats": "ashby",
@@ -388,6 +396,7 @@
  "Axross Pte Ltd": null,
  "Azalea Robotics Corporation": null,
  "BIK": null,
+ "BLUUMBIO": null,
  "Balance": null,
  "Baraka": null,
  "Bayworks": null,
@@ -399,6 +408,8 @@
   "slug": "beam",
   "team_size": 5
  },
+ "BeeSafe AI": null,
+ "Before Health": null,
  "Beglaubigt.de": null,
  "BelozFi": null,
  "Belvo": {
@@ -561,6 +572,7 @@
   "slug": "ctgt",
   "team_size": 10
  },
+ "Cactus": null,
  "Cair Health": null,
  "Callab AI": null,
  "Calltree": null,
@@ -806,6 +818,7 @@
  "Coinrule": null,
  "CollectWise": null,
  "Collectly": null,
+ "Colony": null,
  "Comena": {
   "ats": "ashby",
   "batch": "Summer 2025",
@@ -860,6 +873,13 @@
   "slug": "confido",
   "team_size": 65
  },
+ "Constant": null,
+ "Constellation Space": {
+  "ats": "ashby",
+  "batch": "Winter 2026",
+  "slug": "constellationspace",
+  "team_size": 6
+ },
  "Consus": null,
  "Conta Simples": null,
  "Context.dev": null,
@@ -891,6 +911,12 @@
   "batch": "Winter 2023",
   "slug": "cosine",
   "team_size": 12
+ },
+ "Cosmic Robotics": {
+  "ats": "ashby",
+  "batch": "Summer 2026",
+  "slug": "cosmic-robotics",
+  "team_size": 8
  },
  "Cotera": null,
  "Cotool": null,
@@ -1161,7 +1187,9 @@
  },
  "Every": null,
  "Evidence": null,
+ "Exin Therapeutics": null,
  "Exonic": null,
+ "Experiential Labs": null,
  "Explorex": null,
  "Eze": null,
  "F2": null,
@@ -1196,6 +1224,7 @@
   "team_size": 200
  },
  "Fifth Door": null,
+ "Financial Datasets": null,
  "Finch": {
   "ats": "ashby",
   "batch": "Summer 2020",
@@ -1287,6 +1316,8 @@
  "Flockjay": null,
  "Floot": null,
  "Floracene": null,
+ "Florin": null,
+ "Flowmingo": null,
  "Flowtel": {
   "ats": "ashby",
   "batch": "Winter 2025",
@@ -1335,6 +1366,7 @@
  },
  "Freya": null,
  "FrontPage": null,
+ "Frontier Computing": null,
  "Function of Beauty": null,
  "FurtherAI": {
   "ats": "ashby",
@@ -1402,6 +1434,7 @@
  },
  "Giveffect": null,
  "Glass Health": null,
+ "Glasskube": null,
  "Glen": null,
  "Glimpse": {
   "ats": "ashby",
@@ -1436,6 +1469,7 @@
   "team_size": 25
  },
  "GovernGPT": null,
+ "Gradon": null,
  "Great Question": {
   "ats": "ashby",
   "batch": "Winter 2021",
@@ -1519,6 +1553,7 @@
   "slug": "harbor",
   "team_size": 4
  },
+ "HarnessRouter": null,
  "Harper": null,
  "Haven": {
   "ats": "greenhouse",
@@ -1743,6 +1778,7 @@
   "team_size": 25
  },
  "Jinba": null,
+ "Jinko": null,
  "Joy": null,
  "Juicebox": {
   "ats": "ashby",
@@ -1774,6 +1810,7 @@
  "JuziBot": null,
  "Kabilah": null,
  "KaiPod Learning": null,
+ "Kairox Systems": null,
  "Kaizen": null,
  "Kalam Labs": null,
  "Kalinda": null,
@@ -1803,6 +1840,13 @@
  },
  "Kino AI": null,
  "Kinro": null,
+ "Kinter": {
+  "ats": "lever",
+  "batch": "Winter 2020",
+  "slug": "kinter",
+  "team_size": 30
+ },
+ "Kita": null,
  "Kivo Health": {
   "ats": "ashby",
   "batch": "Winter 2023",
@@ -1921,6 +1965,7 @@
  "Lemma": null,
  "LemonLime": null,
  "Letter AI": null,
+ "Letterdrop": null,
  "LightSprint": null,
  "Lightberry": null,
  "Lightdash": {
@@ -1973,6 +2018,7 @@
  "Locke": null,
  "Logical": null,
  "Loombotic": null,
+ "Loops": null,
  "LootRush": null,
  "Luca IQ": null,
  "Lucebox": null,
@@ -2024,6 +2070,7 @@
   "team_size": 2
  },
  "Manicule": null,
+ "Mantle Machines": null,
  "Manufact": null,
  "Marble": {
   "ats": "ashby",
@@ -2050,6 +2097,7 @@
   "slug": "maymobility",
   "team_size": 260
  },
+ "Mayter": null,
  "Maywood": null,
  "Mbodi AI": null,
  "Measured": null,
@@ -2141,6 +2189,7 @@
  "Misprint": null,
  "MixRank": null,
  "Miyagi Labs": null,
+ "Mobius Materials": null,
  "MochaCare": null,
  "Mochi": null,
  "Model ML": null,
@@ -2184,6 +2233,7 @@
   "team_size": 5
  },
  "Motion": null,
+ "Multifactor": null,
  "Multiplier": null,
  "Multiply Labs": {
   "ats": "lever",
@@ -2285,6 +2335,7 @@
   "team_size": 100
  },
  "Novaflow": null,
+ "Novelcare": null,
  "Novig": {
   "ats": "ashby",
   "batch": "Summer 2022",
@@ -2317,6 +2368,7 @@
  "OS3": null,
  "OWNY": null,
  "OctaPulse": null,
+ "Octolane AI": null,
  "Ocular AI": null,
  "Odeko": {
   "ats": "greenhouse",
@@ -2345,6 +2397,7 @@
  "Ohm": null,
  "Okteto": null,
  "Olympian Motors": null,
+ "Olympus Auto": null,
  "Omnistrate": null,
  "OnDeck AI": null,
  "One Robot": {
@@ -2369,6 +2422,7 @@
  },
  "OneSignal": null,
  "OneStop": null,
+ "OneText": null,
  "Oneleet": {
   "ats": "ashby",
   "batch": "Summer 2022",
@@ -2471,6 +2525,7 @@
  "Pangea.app": null,
  "Pango": null,
  "Pangolin": null,
+ "Parabolic Bio": null,
  "ParadeDB": null,
  "Paradev (formerly Superset)": null,
  "Paradigm": {
@@ -2486,6 +2541,12 @@
   "team_size": 2
  },
  "Paragon AI": null,
+ "Parallel": {
+  "ats": "ashby",
+  "batch": "Winter 2024",
+  "slug": "parallel",
+  "team_size": 40
+ },
  "Parallel Bio": {
   "ats": "ashby",
   "batch": "Summer 2021",
@@ -2530,6 +2591,7 @@
  "Peppr AI": null,
  "Per Diem": null,
  "PerfectBit, Inc.": null,
+ "Perit.AI": null,
  "PermitFlow": {
   "ats": "ashby",
   "batch": "Winter 2022",
@@ -2553,6 +2615,7 @@
   "slug": "phoenix",
   "team_size": 70
  },
+ "Phone Harness": null,
  "Phonely": {
   "ats": "ashby",
   "batch": "Summer 2024",
@@ -2644,6 +2707,13 @@
   "team_size": 180
  },
  "Powder": null,
+ "Prana": null,
+ "Praxis Robotics": {
+  "ats": "ashby",
+  "batch": "Summer 2026",
+  "slug": "praxisrobotics",
+  "team_size": 3
+ },
  "Prelim": {
   "ats": "ashby",
   "batch": "Summer 2017",
@@ -2775,7 +2845,9 @@
   "team_size": 120
  },
  "REVER": null,
+ "RMFG": null,
  "ROE": null,
+ "Radical": null,
  "Rainbrand": null,
  "Raindrop": {
   "ats": "ashby",
@@ -2828,6 +2900,7 @@
   "slug": "realitydefender",
   "team_size": 54
  },
+ "Reason": null,
  "Reason Machines": null,
  "Rebill": null,
  "Rebolt": null,
@@ -3045,6 +3118,7 @@
  "Saphira AI": null,
  "Sapling.ai": null,
  "Saturn": null,
+ "Sauna": null,
  "Sava": null,
  "Sava Trust Company": null,
  "Scalar Field": null,
@@ -3085,6 +3159,7 @@
   "team_size": 11
  },
  "Shape (ShapeScale)": null,
+ "ShapeScale": null,
  "Shasta Health": null,
  "Shepherd": {
   "ats": "ashby",
@@ -3096,6 +3171,8 @@
  "Shiboleth": null,
  "Shimmer": null,
  "ShipBob": null,
+ "Shiraz AI": null,
+ "Shoptiques": null,
  "Short Story": {
   "ats": "ashby",
   "batch": "Summer 2019",
@@ -3127,6 +3204,7 @@
  "Signatur Biosciences": null,
  "Silimate": null,
  "SilkChart": null,
+ "Silmaril": null,
  "Silurian": null,
  "Sim": {
   "ats": "ashby",
@@ -3254,6 +3332,7 @@
  "Splash Inc.": null,
  "Spot Health": null,
  "Spott": null,
+ "Sprites": null,
  "SpruceID": {
   "ats": "ashby",
   "batch": "Winter 2021",
@@ -3280,6 +3359,7 @@
  "Starcloud": null,
  "Stardex": null,
  "Stardrift": null,
+ "Statular": null,
  "Stayflexi": null,
  "Steinmetz": null,
  "Stepful": {
@@ -3344,6 +3424,7 @@
   "slug": "superset",
   "team_size": 4
  },
+ "Superunit": null,
  "SureBright": null,
  "Surface Labs": null,
  "Svix": {
@@ -3353,6 +3434,7 @@
   "team_size": 12
  },
  "Swadesh": null,
+ "Swarmageddon": null,
  "Swayable": {
   "ats": "greenhouse",
   "batch": "Winter 2018",
@@ -3367,6 +3449,7 @@
  },
  "Sweetspot": null,
  "Swif.ai": null,
+ "Swif.ai UEM": null,
  "SwiftSku": null,
  "Sygaldry Technologies": {
   "ats": "ashby",
@@ -3403,6 +3486,7 @@
   "team_size": 150
  },
  "Talkable": null,
+ "Talos": null,
  "Tamarind Bio": {
   "ats": "ashby",
   "batch": "Winter 2024",
@@ -3492,6 +3576,12 @@
   "team_size": 40
  },
  "Tilt (f.k.a. Delphia)": null,
+ "Tinfoil": {
+  "ats": "greenhouse",
+  "batch": "Spring 2025",
+  "slug": "tinfoil",
+  "team_size": 5
+ },
  "Tint": null,
  "Titan": {
   "ats": "ashby",
@@ -3543,6 +3633,7 @@
  },
  "TrueBiz": null,
  "TrueClaim": null,
+ "TrueVault": null,
  "Trueplace": null,
  "Truewind": null,
  "Truss": null,
@@ -3618,6 +3709,7 @@
  "Uplift AI": null,
  "Upsolve": null,
  "Upsolve AI": null,
+ "Upstream": null,
  "Usul": {
   "ats": "ashby",
   "batch": "Summer 2024",
@@ -3685,6 +3777,7 @@
  },
  "Verne Robotics": null,
  "Vernius Systems, Inc.": null,
+ "Verno": null,
  "Versable": null,
  "Verse Medical": {
   "ats": "ashby",
@@ -3773,7 +3866,9 @@
  "Weekend (fmr. Volley)": null,
  "Wefunder": null,
  "Westgate": null,
+ "Whalesync": null,
  "Whatnot": null,
+ "Whitespace": null,
  "Wifi Dabba, Inc.": null,
  "Wildcard": null,
  "Willow": null,
@@ -3807,6 +3902,7 @@
  "Yarn": null,
  "Yassir": null,
  "Yondu": null,
+ "Yoneda Labs": null,
  "YouShift": null,
  "Yuma AI": null,
  "Yummy Future": null,
@@ -3857,6 +3953,7 @@
   "team_size": 60
  },
  "Zolvo": null,
+ "Zorba": null,
  "Zuddl": null,
  "Zudo": null,
  "Zuma": null,
